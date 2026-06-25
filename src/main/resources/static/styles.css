@@ -1,0 +1,183 @@
+:root {
+  color-scheme: light;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: #eef4f3;
+  color: #17211f;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+button {
+  border: 0;
+  border-radius: 6px;
+  background: #116466;
+  color: white;
+  cursor: pointer;
+  min-height: 42px;
+  padding: 0 14px;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: .55;
+}
+
+input {
+  border: 1px solid #b8c8c4;
+  border-radius: 6px;
+  min-height: 42px;
+  padding: 0 12px;
+  width: 100%;
+}
+
+.shell {
+  display: grid;
+  gap: 18px;
+  grid-template-columns: minmax(280px, 380px) 1fr;
+  min-height: 100vh;
+  padding: 24px;
+}
+
+.panel {
+  background: #ffffff;
+  border: 1px solid #d8e3e0;
+  border-radius: 8px;
+  padding: 20px;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+
+h1 {
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+h2 {
+  font-size: 22px;
+  margin-top: 4px;
+}
+
+h3 {
+  font-size: 16px;
+  margin: 20px 0 10px;
+}
+
+.tabs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.tab {
+  background: #e6efed;
+  color: #1c3431;
+}
+
+.tab.active {
+  background: #116466;
+  color: white;
+}
+
+#auth-form,
+.booking-grid {
+  display: grid;
+  gap: 10px;
+}
+
+#fullName {
+  display: none;
+}
+
+.register-mode #fullName {
+  display: block;
+}
+
+.toolbar {
+  align-items: center;
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+#user-label {
+  color: #50615d;
+  font-size: 14px;
+}
+
+.booking-grid {
+  grid-template-columns: 120px 180px 130px;
+}
+
+.status {
+  background: #f4f8f7;
+  border: 1px solid #d8e3e0;
+  border-radius: 6px;
+  color: #36504b;
+  margin: 16px 0;
+  min-height: 42px;
+  padding: 10px 12px;
+}
+
+.slots,
+.appointments {
+  display: grid;
+  gap: 10px;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+}
+
+.slot,
+.appointment {
+  border: 1px solid #d8e3e0;
+  border-radius: 8px;
+  padding: 12px;
+}
+
+.slot button,
+.appointment button {
+  margin-top: 10px;
+  width: 100%;
+}
+
+.muted {
+  color: #65746f;
+}
+
+.badge {
+  background: #dfece8;
+  border-radius: 999px;
+  color: #23413c;
+  display: inline-block;
+  font-size: 12px;
+  margin-top: 8px;
+  padding: 4px 8px;
+}
+
+@media (max-width: 760px) {
+  .shell {
+    grid-template-columns: 1fr;
+    padding: 12px;
+  }
+
+  .booking-grid {
+    grid-template-columns: 1fr;
+  }
+}

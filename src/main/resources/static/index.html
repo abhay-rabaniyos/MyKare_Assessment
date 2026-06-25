@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MyCare Appointments</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <main class="shell">
+    <section class="panel auth-panel">
+      <h1>MyCare Appointments</h1>
+      <div class="tabs">
+        <button class="tab active" data-auth-tab="login">Login</button>
+        <button class="tab" data-auth-tab="register">Register</button>
+      </div>
+      <form id="auth-form">
+        <input id="fullName" name="fullName" placeholder="Full name">
+        <input id="email" name="email" type="email" placeholder="Email" required>
+        <input id="password" name="password" type="password" placeholder="Password" required>
+        <button id="auth-submit" type="submit">Login</button>
+      </form>
+    </section>
+
+    <section class="panel workflow-panel">
+      <div class="toolbar">
+        <div>
+          <p id="user-label">Not signed in</p>
+          <h2>Appointment workflow</h2>
+        </div>
+        <button id="logout" type="button">Logout</button>
+      </div>
+
+      <form id="slot-form" class="booking-grid">
+        <input id="doctorId" type="number" min="1" value="1" required>
+        <input id="date" type="date" required>
+        <button type="submit">Fetch slots</button>
+      </form>
+
+      <div id="status" class="status">Ready</div>
+      <div id="slots" class="slots"></div>
+      <h3>Your appointments</h3>
+      <div id="appointments" class="appointments"></div>
+    </section>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>
